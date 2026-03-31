@@ -1,0 +1,54 @@
+# --- SECURITY AND CONFIGURATION ---
+# Ignore environment variables and credentials
+.env
+.env.*
+*.key
+*.pem
+config.php
+credentials.json
+
+# --- SYSTEM FILES ---
+# Windows
+Thumbs.db
+desktop.ini
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- EDITORS AND IDEs ---
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+# IntelliJ / WebStorm / PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# --- DEPENDENCIES AND COMPILATION ---
+# Node.js
+node_modules/
+npm-debug.log*
+# Python
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.venv/
+# Build / Dist (Output folders)
+dist/
+build/
+bin/
+out/
+
+# --- TEMPORARY AND LOGS ---
+*.log
+*.tmp
+*.temp
+.swp
+
+# --- PRIVATE FILES ---
+private/

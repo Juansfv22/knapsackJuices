@@ -1,0 +1,34 @@
+{
+  "simulation": {
+    "test_cases": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100],
+    "max_capacity_range": [1000, 10000],
+    "juice_types_count": 3
+  },
+
+  "orders": {
+    "volume_range": [50, 600],
+    "profit_range": [1.0, 2.0]
+  },
+
+  "output": {
+    "results_dir": "results",
+    "save_results": true
+  },
+
+  "single_run": {
+    "capacity": 5000,
+    "profits": {
+      "Juice_0": 1.5,
+      "Juice_1": 1.8,
+      "Juice_2": 1.2,
+      "Juice_3": 1.3
+    },
+    "orders": {
+      "Juice_0": [100, 200, 300],
+      "Juice_1": [150, 250],
+      "Juice_2": [120, 220, 320],
+      "Juice_3": [680, 180, 280]
+    },
+    "enabled": true
+  }
+}

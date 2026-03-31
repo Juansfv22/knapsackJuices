@@ -1,0 +1,21 @@
+# Normalize line endings automatically
+* text=auto
+
+# Explicitly mark Python files as text
+*.py text
+
+# Text data files
+*.txt text
+
+# Markdown files
+*.md text
+
+# Config files
+*.ini text
+*.cfg text
+
+# Treat binary files correctly (if any appear later)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
